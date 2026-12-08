@@ -1,0 +1,63 @@
+<dashboard version="1.1">
+  <label>Zeus SOC Dashboard</label>
+  <row>
+    <panel>
+      <title>Zeus Alerts Over Time</title>
+      <chart>
+        <search>
+          <query>index=main sourcetype=suricata_eve event_type=alert alert.signature="LAB ZEUS*" | timechart span=5m count by alert.signature</query>
+          <earliest>-24h@h</earliest>
+          <latest>now</latest>
+        </search>
+        <option name="charting.chart">column</option>
+        <option name="charting.chart.stackMode">stacked</option>
+      </chart>
+    </panel>
+    <panel>
+      <title>Top Zeus Signatures</title>
+      <chart>
+        <search>
+          <query>index=main sourcetype=suricata_eve event_type=alert alert.signature="LAB ZEUS*" | stats count by alert.signature | sort - count</query>
+          <earliest>-24h@h</earliest>
+          <latest>now</latest>
+        </search>
+        <option name="charting.chart">bar</option>
+      </chart>
+    </panel>
+  </row>
+  <row>
+    <panel>
+      <title>Top HTTP Destinations</title>
+      <table>
+        <search>
+          <query>index=main sourcetype=suricata_eve event_type=http | stats count by http.hostname, dest_ip | sort - count | head 10</query>
+          <earliest>-24h@h</earliest>
+          <latest>now</latest>
+        </search>
+      </table>
+    </panel>
+    <panel>
+      <title>Sysmon Events by EventCode</title>
+      <chart>
+        <search>
+          <query>index=main source="WinEventLog:Microsoft-Windows-Sysmon/Operational" | stats count by EventCode | sort - count</query>
+          <earliest>-24h@h</earliest>
+          <latest>now</latest>
+        </search>
+        <option name="charting.chart">column</option>
+      </chart>
+    </panel>
+  </row>
+  <row>
+    <panel>
+      <title>Correlation: Network C2 Alert + Host Process</title>
+      <table>
+        <search>
+          <query>(index=main sourcetype=suricata_eve event_type=alert alert.signature="LAB ZEUS*") OR (index=main source="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCode=1 CommandLine="*gate.php*") | eval url=coalesce('http.url', replace(CommandLine, "^.*?http://[^/]+(/[^ \"]*).*$", "\1")) | eval kind=if(sourcetype="suricata_eve","network","host") | bin _time span=1m | stats values(alert.signature) as signatures, values(CommandLine) as commandline, values(Image) as process, values(src_ip) as src_ip, dc(kind) as sources by _time, url | where sources=2</query>
+          <earliest>-24h@h</earliest>
+          <latest>now</latest>
+        </search>
+      </table>
+    </panel>
+  </row>
+</dashboard>

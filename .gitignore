@@ -1,0 +1,4 @@
+volatility/malfind_all/
+volatility/malfind_856/
+*.vmem
+*.dmp

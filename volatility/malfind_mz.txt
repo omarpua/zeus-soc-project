@@ -1,0 +1,166 @@
+Process: System Pid: 4 Address: 0x1a0000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 38, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x001a0000  4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00   MZ..............
+--
+
+Process: System Pid: 4 Address: 0x170000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 38, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x00170000  4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00   MZ..............
+--
+
+Process: System Pid: 4 Address: 0x1d0000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 38, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x001d0000  4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00   MZ..............
+--
+
+Process: winlogon.exe Pid: 632 Address: 0xae0000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 38, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x00ae0000  4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00   MZ..............
+--
+
+Process: services.exe Pid: 676 Address: 0x7e0000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 38, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x007e0000  4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00   MZ..............
+--
+
+Process: lsass.exe Pid: 688 Address: 0xa10000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 38, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x00a10000  4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00   MZ..............
+--
+
+Process: vmacthlp.exe Pid: 844 Address: 0x640000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 38, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x00640000  4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00   MZ..............
+--
+
+Process: svchost.exe Pid: 856 Address: 0xb70000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 38, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x00b70000  4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00   MZ..............
+--
+
+Process: svchost.exe Pid: 936 Address: 0x8d0000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 38, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x008d0000  4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00   MZ..............
+--
+
+Process: svchost.exe Pid: 1028 Address: 0x2450000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 38, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x02450000  4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00   MZ..............
+--
+
+Process: svchost.exe Pid: 1088 Address: 0x8b0000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 38, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x008b0000  4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00   MZ..............
+--
+
+Process: svchost.exe Pid: 1148 Address: 0x9f0000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 38, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x009f0000  4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00   MZ..............
+--
+
+Process: spoolsv.exe Pid: 1432 Address: 0x920000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 38, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x00920000  4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00   MZ..............
+--
+
+Process: vmtoolsd.exe Pid: 1668 Address: 0x15e0000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 38, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x015e0000  4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00   MZ..............
+--
+
+Process: VMUpgradeHelper Pid: 1788 Address: 0x930000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 38, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x00930000  4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00   MZ..............
+--
+
+Process: TPAutoConnSvc.e Pid: 1968 Address: 0xdf0000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 38, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x00df0000  4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00   MZ..............
+--
+
+Process: alg.exe Pid: 216 Address: 0x7b0000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 38, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x007b0000  4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00   MZ..............
+--
+
+Process: wscntfy.exe Pid: 888 Address: 0x800000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 38, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x00800000  4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00   MZ..............
+--
+
+Process: TPAutoConnect.e Pid: 1084 Address: 0xc50000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 38, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x00c50000  4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00   MZ..............
+--
+
+Process: wuauclt.exe Pid: 1732 Address: 0x1000000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 38, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x01000000  4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00   MZ..............
+--
+
+Process: explorer.exe Pid: 1724 Address: 0x15d0000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 38, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x015d0000  4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00   MZ..............
+--
+
+Process: VMwareTray.exe Pid: 432 Address: 0xd70000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 38, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x00d70000  4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00   MZ..............
+--
+
+Process: VMwareUser.exe Pid: 452 Address: 0x1530000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 38, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x01530000  4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00   MZ..............
+--
+
+Process: wuauclt.exe Pid: 468 Address: 0x12d0000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 38, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x012d0000  4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00   MZ..............
